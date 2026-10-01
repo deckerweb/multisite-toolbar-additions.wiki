@@ -2,11 +2,11 @@
 
 **Many sites. One move. · Viele Sites. Ein Handgriff.**
 
-[English guide](English.md) · [Deutsche Anleitung](Deutsch.md)
+[English guide](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English) · [Deutsche Anleitung](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch)
 
-[English FAQ](FAQ-English.md) · [Deutsche FAQ](FAQ-Deutsch.md)
+[English FAQ](https://github.com/deckerweb/multisite-toolbar-additions/wiki/FAQ-English) · [Deutsche FAQ](https://github.com/deckerweb/multisite-toolbar-additions/wiki/FAQ-Deutsch)
 
-[English changelog](Changelog-English.md) · [Deutscher Changelog](Changelog-Deutsch.md)
+[English changelog](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Changelog-English) · [Deutscher Changelog](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Changelog-Deutsch)
 
 [Releases](https://github.com/deckerweb/multisite-toolbar-additions/releases/latest) · [Support](https://github.com/deckerweb/multisite-toolbar-additions/issues)
 
