@@ -1,19 +1,15 @@
-**Multisite Toolbar Additions**
+## English
 
-[Home](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Home) · [Download](https://github.com/deckerweb/multisite-toolbar-additions/releases/latest)
-
-**English**
-
+- [Getting started](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English#installation-and-first-steps)
 - [Guide](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English)
-- [Your toolbar menu](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English#your-wordpress-menu)
-- [Upload shortcuts](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English#upload-shortcuts)
 - [FAQ by topic](https://github.com/deckerweb/multisite-toolbar-additions/wiki/FAQ-English)
 - [Changelog](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Changelog-English)
+- [Help and security](https://github.com/deckerweb/multisite-toolbar-additions/security/policy)
 
-**Deutsch**
+## Deutsch
 
+- [Erste Schritte](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch#installation-und-erste-schritte)
 - [Anleitung](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch)
-- [Dein Toolbar-Menü](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch#dein-wordpress-menü)
-- [Upload-Verknüpfungen](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch#upload-verknüpfungen)
 - [Fragen nach Themen](https://github.com/deckerweb/multisite-toolbar-additions/wiki/FAQ-Deutsch)
 - [Änderungsverlauf](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Changelog-Deutsch)
+- [Hilfe und Sicherheit](https://github.com/deckerweb/multisite-toolbar-additions/security/policy)
