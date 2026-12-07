@@ -1,5 +1,6 @@
 ## English
 
+- [Home](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Home)
 - [Getting started](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English#installation-and-first-steps)
 - [Guide](https://github.com/deckerweb/multisite-toolbar-additions/wiki/English)
 - [FAQ by topic](https://github.com/deckerweb/multisite-toolbar-additions/wiki/FAQ-English)
@@ -8,6 +9,7 @@
 
 ## Deutsch
 
+- [Startseite](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Home)
 - [Erste Schritte](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch#installation-und-erste-schritte)
 - [Anleitung](https://github.com/deckerweb/multisite-toolbar-additions/wiki/Deutsch)
 - [Fragen nach Themen](https://github.com/deckerweb/multisite-toolbar-additions/wiki/FAQ-Deutsch)
